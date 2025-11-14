@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Haven</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <header>
+            <h1>Book Haven</h1>
+        </header>
+        
+        <nav>
+            <ul>
+                <li><a href="#" onclick="changeContent('home')">Home</a></li>
+                <li><a href="#" onclick="changeContent('books')">Books</a></li>
+                <li><a href="#" onclick="changeContent('about')">About</a></li>
+                <li><a href="#" onclick="changeContent('contact')">Contact</a></li>
+            </ul>
+        </nav>
+        
+        <main>
+            <div id="content">
+                <h2>Welcome to Book Haven!</h2>
+                <p>Discover your next favorite read in our curated collection of books.</p>
+                <div id="book-store"></div>
+            </div>
+        </main>
+        
+        <footer>
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#" onclick="changeContent('home')">Home</a></li>
+                        <li><a href="#" onclick="changeContent('books')">Books</a></li>
+                        <li><a href="#" onclick="changeContent('about')">About Us</a></li>
+                        <li><a href="#" onclick="changeContent('contact')">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Connect With Us</h3>
+                    <div class="social-links">
+                        <a href="https://discord.gg/yourserver" target="_blank" class="social-icon discord" aria-label="Join us on Discord">
+                            <span>Discord</span>
+                        </a>
+                        <a href="https://wa.me/yourphonenumber" target="_blank" class="social-icon whatsapp" aria-label="Chat with us on WhatsApp">
+                            <span>WhatsApp</span>
+                        </a>
+                        <a href="https://facebook.com/yourpage" target="_blank" class="social-icon facebook" aria-label="Follow us on Facebook">
+                            <span>Facebook</span>
+                        </a>
+                        <a href="https://youtube.com/yourchannel" target="_blank" class="social-icon youtube" aria-label="Subscribe to our YouTube channel">
+                            <span>YouTube</span>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p>Email: info@bookhaven.com</p>
+                    <p>Phone: (555) 123-4567</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Book Haven. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
